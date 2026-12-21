@@ -212,7 +212,7 @@ const shellInput = document.getElementById('shellInput');
 const shellBody = document.getElementById('shellBody');
 const commands = {
   help: 'Commands: <strong>help</strong>, <strong>profil</strong>, <strong>competences</strong>, <strong>experience</strong>, <strong>ftth</strong>, <strong>5g</strong>, <strong>contact</strong>, <strong>clear</strong>',
-  profil: 'Product Line Manager and Technical Pre-Sales at ALM Telecoms. Telecommunications and Networks Engineer with previous ISP support experience at ALTEN.',
+  profil: 'Product Line Manager and Pre-Sales Engineer at ALM Telecoms. Telecommunications and Networks Engineer with previous ISP support experience at ALTEN.',
   competences: 'FTTH/GPON, QoS, MPLS/OSPF/BGP, ACL, 5G SA (Open5GS, UERANSIM), Suricata, OVS/Ryu, Grafana, GNS3/EVE-NG, Python, React, AWS Cloud Foundations.',
   experience: 'ALM Telecoms (Dec 2026–present), ALTEN (Feb–Dec 2026), Airtel via T.M.C (2023–2024), Airtel via RAINBOW Sarl (2022).',
   ftth: 'FTTH architecture: NRO → OLT → PM → Splitter 1:32 → PBO → PTO → CPE. 24/7 QoS monitoring.',
